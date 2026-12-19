@@ -90,7 +90,7 @@
 </p>
 
 ---
-
+<!-- 
 ## 📊 GitHub Stats
 
 <p align="center">
@@ -127,7 +127,7 @@
   <img src="https://github-profile-trophy.vercel.app/?username=pandurangteke9545&theme=monokai&row=2&column=3" alt="GitHub Trophies" />
 </p>
 
----
+--- -->
 
 ## 👀 Profile Visitors
 
