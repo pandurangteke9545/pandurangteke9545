@@ -16,6 +16,22 @@
 
 ## 🧑‍💻 Experience
 
+ **Innatus IT Solutions Pvt. Ltd. - Full Stack Developer
+ 📅 *June 2025 – Present*
+– Tax Application
+– Worked on an enterprise-level tax and revenue management web application designed to manage busi-
+ness operations and financial processes such as payments, remittances, bank accounts, correspondence,
+and batch processing.
+– Worked on developing and maintaining web application features using the MERN stack.
+– Implemented business requirements based on project needs.
+– Worked on different modules such as Reference Data, Correspondence, Payment Processing, Remit-
+tance, Bank Account Payments, and Batch Management.
+– Implemented form validations and business logic to ensure accurate data handling.
+– Developed and updated user interfaces using React.js.
+– Applied business rules, workflow validation, and role-based access control.
+– Handled API responses and resolved issues during development.
+– Coordinated with team members to understand requirements and complete assigned tasks.
+
 **QICPIC INNOVATION PVT. LTD** — Full Stack Developer  
 📅 *Dec 2024 – May 2025*
 
